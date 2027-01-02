@@ -462,3 +462,37 @@ Small reminder, Shradha — the GitHub login card above is still open. Enter it 
 Shrdha, the GitHub login wait expired, so the repo is not created yet. No problem — study first.
 
 When you are free, just say “continue GitHub” and I’ll restart it. Deadline is tomorrow 1 Jan, 11:59 PM, so we still have time.
+
+## User
+
+Final file
+
+## Assistant
+
+Here is the final file, Shradha — version 13, the design you approved.
+
+## Assistant
+
+[Shown to the user as its own item: the file "FileSure final file", workspace/your_files/filesure-project/filesure-version-13-preview.html. Open it with `muse.read`.]
+
+## Assistant
+
+For submission, use these links:
+- **Live page:** https://shradha-chougule.github.io/filesure-company-story/
+- **GitHub repo:** https://github.com/shradha-chougule/filesure-company-story
+
+Repo and live link are ready, ai-chats file is uploaded. Only your 5-minute video and final submit are pending — deadline tonight, 1 Jan, 11:59 PM.
+
+## User
+
+Give me link for this chat
+
+## Assistant
+
+Here, Shradha — copy-paste this in the **AI chats** box:
+
+Submit now, deadline is tonight 11:59 PM.
+
+## Assistant
+
+[Shown to the user as its own item: a link card "https://github.com/shradha-chougule/filesure-company-story/blob/main/ai-chats/02-filesure-project-continue-here.md", https://github.com/shradha-chougule/filesure-company-story/blob/main/ai-chats/02-filesure-project-continue-here.md.]
